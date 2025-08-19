@@ -1,0 +1,11 @@
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="50" cy="50" r="45" fill="indigo" fill-opacity="0.1"/>
+<path d="M30 20H70C75.5228 20 80 24.4772 80 30V70C80 75.5228 75.5228 80 70 80H30C24.4772 80 20 75.5228 20 70V30C20 24.4772 24.4772 20 30 20Z" fill="indigo"/>
+<path d="M35 30H65V35H35V30Z" fill="white"/>
+<path d="M35 40H65V45H35V40Z" fill="white"/>
+<path d="M35 50H65V55H35V50Z" fill="white"/>
+<path d="M35 60H55V65H35V60Z" fill="white"/>
+<circle cx="50" cy="50" r="15" stroke="purple" stroke-width="4"/>
+<path d="M50 35V65" stroke="purple" stroke-width="4" stroke-linecap="round"/>
+<path d="M35 50H65" stroke="purple" stroke-width="4" stroke-linecap="round"/>
+</svg>

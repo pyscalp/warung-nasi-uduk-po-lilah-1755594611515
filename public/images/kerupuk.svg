@@ -1,0 +1,12 @@
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="300" rx="16" fill="#F0F8FF"/>
+<circle cx="150" cy="150" r="60" fill="#FFD700"/>
+<circle cx="250" cy="150" r="60" fill="#FFD700"/>
+<circle cx="200" cy="220" r="60" fill="#FFD700"/>
+<path d="M150 150L120 120L150 90L180 120L150 150Z" fill="#FFA500"/>
+<path d="M250 150L220 120L250 90L280 120L250 150Z" fill="#FFA500"/>
+<path d="M200 220L170 190L200 160L230 190L200 220Z" fill="#FFA500"/>
+<path d="M150 150L180 180L150 210L120 180L150 150Z" fill="#FFD700"/>
+<path d="M250 150L280 180L250 210L220 180L250 150Z" fill="#FFD700"/>
+<path d="M200 220L230 250L200 280L170 250L200 220Z" fill="#FFD700"/>
+</svg>

@@ -1,0 +1,20 @@
+<!-- public/images/hero-home.svg -->
+<svg width="800" height="600" viewBox="0 0 800 600" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="800" height="600" fill="#E0F2F7"/>
+<path d="M0 300L200 200L400 300L600 200L800 300V600H0V300Z" fill="url(#paint0_linear_1_2)"/>
+<circle cx="400" cy="250" r="150" fill="#A7C7E7"/>
+<path d="M400 150C400 150 450 200 400 250C350 300 400 350 400 350C400 350 350 300 400 250C450 200 400 150 400 150Z" fill="#6A5ACD"/>
+<path d="M400 250L450 200L400 150L350 200L400 250Z" fill="#483D8B"/>
+<path d="M400 250L450 300L400 350L350 300L400 250Z" fill="#483D8B"/>
+<path d="M400 250L400 150L450 200L400 250Z" fill="#8A2BE2"/>
+<path d="M400 250L400 350L450 300L400 250Z" fill="#8A2BE2"/>
+<path d="M400 250L350 200L400 150L400 250Z" fill="#6A5ACD"/>
+<path d="M400 250L350 300L400 350L400 250Z" fill="#6A5ACD"/>
+<text x="400" y="260" font-family="Arial" font-size="40" fill="white" text-anchor="middle" font-weight="bold">UDUK</text>
+<defs>
+<linearGradient id="paint0_linear_1_2" x1="400" y1="200" x2="400" y2="600" gradientUnits="userSpaceOnUse">
+<stop stop-color="#ADD8E6"/>
+<stop offset="1" stop-color="#6495ED"/>
+</linearGradient>
+</defs>
+</svg>

@@ -1,0 +1,13 @@
+<!-- public/images/logo-po-lilah.svg -->
+<svg width="64" height="64" viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="64" height="64" rx="12" fill="blue"/>
+<path d="M22 20C22 17.7909 23.7909 16 26 16H38C40.2091 16 42 17.7909 42 20V44C42 46.2091 40.2091 48 38 48H26C23.7909 48 22 46.2091 22 44V20Z" fill="white"/>
+<path d="M26 20L38 20L38 24L26 24L26 20Z" fill="indigo"/>
+<path d="M26 28L38 28L38 32L26 32L26 28Z" fill="purple"/>
+<path d="M26 36L38 36L38 40L26 40L26 36Z" fill="indigo"/>
+<path d="M32 24V28" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32 32V36" stroke="white" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="32" cy="22" r="1.5" fill="white"/>
+<circle cx="32" cy="30" r="1.5" fill="white"/>
+<circle cx="32" cy="38" r="1.5" fill="white"/>
+</svg>

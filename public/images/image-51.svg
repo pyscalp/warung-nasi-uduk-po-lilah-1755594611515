@@ -1,0 +1,8 @@
+<!-- public/images/icon-love.svg -->
+<svg width="100" height="100" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+<circle cx="50" cy="50" r="45" fill="purple" fill-opacity="0.1"/>
+<path d="M50 25C50 25 40 15 30 25C20 35 20 50 50 75C80 50 80 35 70 25C60 15 50 25 50 25Z" fill="purple"/>
+<path d="M50 35C50 35 45 30 40 35C35 40 35 45 50 60C65 45 65 40 60 35C55 30 50 35 50 35Z" fill="white"/>
+<path d="M50 35L45 40L50 45L55 40L50 35Z" fill="blue"/>
+<path d="M50 45L45 50L50 55L55 50L50 45Z" fill="indigo"/>
+</svg>

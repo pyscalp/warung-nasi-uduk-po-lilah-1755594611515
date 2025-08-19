@@ -1,0 +1,13 @@
+<!-- public/images/gallery-exterior.svg -->
+<svg width="400" height="300" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="400" height="300" rx="16" fill="#F0F8FF"/>
+<rect x="50" y="100" width="300" height="150" rx="10" fill="#ADD8E6"/>
+<rect x="150" y="150" width="100" height="100" rx="5" fill="#6495ED"/>
+<rect x="180" y="170" width="40" height="80" fill="#483D8B"/>
+<path d="M50 100L200 50L350 100V250H50V100Z" fill="#A7C7E7"/>
+<path d="M100 120L100 140L120 140L120 120L100 120Z" fill="#8A2BE2"/>
+<path d="M280 120L280 140L300 140L300 120L280 120Z" fill="#8A2BE2"/>
+<text x="200" y="80" font-family="Arial" font-size="24" fill="white" text-anchor="middle" font-weight="bold">PO LILAH</text>
+<path d="M170 250L170 280L190 280L190 250L170 250Z" fill="#483D8B"/>
+<path d="M210 250L210 280L230 280L230 250L210 250Z" fill="#483D8B"/>
+</svg>

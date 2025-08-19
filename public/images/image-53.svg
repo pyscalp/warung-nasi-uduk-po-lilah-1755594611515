@@ -1,0 +1,16 @@
+<!-- public/images/about-vision.svg -->
+<svg width="600" height="400" viewBox="0 0 600 400" fill="none" xmlns="http://www.w3.org/2000/svg">
+<rect width="600" height="400" rx="16" fill="#F0F8FF"/>
+<path d="M100 100H500V300H100V100Z" fill="white"/>
+<path d="M150 150L300 250L450 150L300 50L150 150Z" fill="blue"/>
+<path d="M300 250L450 150L450 350L300 250Z" fill="indigo"/>
+<path d="M150 150L300 250L150 350L150 150Z" fill="purple"/>
+<path d="M300 50L450 150L300 250L150 150L300 50Z" fill="blue"/>
+<text x="300" y="180" font-family="Arial" font-size="30" fill="white" text-anchor="middle" font-weight="bold">VISI</text>
+<path d="M150 300L250 300L250 350L150 350L150 300Z" fill="blue"/>
+<path d="M300 300L400 300L400 350L300 350L300 300Z" fill="indigo"/>
+<path d="M450 300L550 300L550 350L450 350L450 300Z" fill="purple"/>
+<text x="200" y="325" font-family="Arial" font-size="16" fill="white" text-anchor="middle">KUALITAS</text>
+<text x="350" y="325" font-family="Arial" font-size="16" fill="white" text-anchor="middle">PELAYANAN</text>
+<text x="500" y="325" font-family="Arial" font-size="16" fill="white" text-anchor="middle">KEPUASAN</text>
+</svg>
